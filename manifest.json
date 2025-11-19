@@ -1,0 +1,242 @@
+{
+  "source_base_path": "C:/Users/seren/source/repos/ase-boose-assignment-LianaHGarcia/BOOSEapp/docfx",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.AppCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.AppCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppCanvas",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.AppCanvas.yml\" sourcestartlinenumber=\"1\">Canvas used for drawing in BOOSE for shapes and text</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.ChangePenColour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.ChangePenColour.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.ChangePenColour",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.ChangePenColour.yml\" sourcestartlinenumber=\"1\">This class implements setpencolour command which sets the pen colour for r,g,b values</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Circleunrestricted.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Circleunrestricted.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Circleunrestricted",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Circleunrestricted.yml\" sourcestartlinenumber=\"1\">Circle command without restrictions on radius and if radius &gt; 0, and 1 integer param is given</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.CommandInput.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.CommandInput.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.CommandInput",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.CommandInput.yml\" sourcestartlinenumber=\"1\">Command factory that creates unrestricted versions of commands: Rect, Circle, MoveTo</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Form1",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Form1.yml\" sourcestartlinenumber=\"1\">Main form for BOOSE application (Liana)\nThis will handle user interface and requests</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MoveTounrestricted.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MoveTounrestricted.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MoveTounrestricted",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MoveTounrestricted.yml\" sourcestartlinenumber=\"1\">This class implements move to command without restrictions</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Rectunrestricted.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Rectunrestricted.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Rectunrestricted",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Test.PenCommandsTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Test.PenCommandsTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Test.PenCommandsTests",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Test.PenCommandsTests.yml\" sourcestartlinenumber=\"1\">unit tests for pen positioning commands: MoveTo and DrawTo\nMoveTo should place the pen exactly at (x,y) without drawing\nDrawTo should draw a line from the current pen position to (x,y) and leave the pen at (x,y)</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Test.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Test.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Test",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.WriteCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.WriteCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.WriteCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.WriteCommand.yml\" sourcestartlinenumber=\"1\">Writes on canvas and logs the text</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
